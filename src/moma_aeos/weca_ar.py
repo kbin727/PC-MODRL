@@ -1,4 +1,4 @@
-"""MOMA-DRL policy network and Numba earliest-gap insertion environment."""
+"""PC-MODRL policy network and Numba earliest-gap insertion environment."""
 from __future__ import annotations
 
 import copy

@@ -1,16 +1,4 @@
-"""MOMA-DRL Actor and Critic networks.
-
-Architecture highlights:
-  - Post-LayerNorm FiLM preference conditioning (so LayerNorm does not cancel
-    out the preference modulation).
-  - Linear-complexity multi-head self-attention (O(N D^2)) over candidate targets
-    conditioned on the preference embedding.
-  - Global cross-attention decoder with satellite dynamic context (t, mem, q_now, f1_now).
-  - Dual-head objective compatibility (profit_head, quality_head) linearly
-    combined with preference lambda, plus cross-attention compatibility score.
-  - Clean flags for component ablations: use_film, use_mhsa, use_global_attn,
-    film_before_ln, use_dual_head.
-"""
+"""PC-MODRL linear attention and conditioning modules."""
 from __future__ import annotations
 
 import math
